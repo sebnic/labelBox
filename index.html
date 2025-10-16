@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Label avec carré rouge</title>
+    
+    <!-- Boosted CSS -->
+    <link rel="stylesheet" href="node_modules/boosted/dist/css/boosted.min.css">
+    
+    <style>
+        .red-square {
+            width: 20px;
+            height: 20px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body class="p-4">
+    <div class="container">
+        <h1 class="mb-4">Label avec carré rouge</h1>
+        
+        <div class="row mb-3 align-items-center">
+            <label class="form-label col-2 mb-0 p-0 text-center text-wrap text-break">Mon label</label>
+            <div class="red-square flex-shrink-0 ms-2"></div>
+        </div>
+        
+        <div class="row mb-3 align-items-center">
+            <label class="form-label col-2 mb-0 p-0 text-center text-wrap text-break">Un label plus long avec plus de texte</label>
+            <div class="red-square flex-shrink-0 ms-2"></div>
+        </div>
+        
+        <div class="row mb-3 align-items-center">
+            <label class="form-label col-2 mb-0 p-0 text-center text-wrap text-break">Court</label>
+            <div class="red-square flex-shrink-0 ms-2"></div>
+        </div>
+        
+        <div class="row mb-3 align-items-center">
+            <label class="form-label col-2 mb-0 p-0 text-center text-wrap text-break">Voici un label avec un texte vraiment très long qui devrait passer à la ligne</label>
+            <div class="red-square flex-shrink-0 ms-2"></div>
+        </div>
+        
+        <hr class="my-4">
+        
+        <h2 class="h4 mb-3">Autres variantes avec classes Boosted</h2>
+        
+        <div class="row mb-3 align-items-center">
+            <label class="form-label col-2 mb-0 p-0 text-center text-wrap text-break">Label primaire</label>
+            <div class="red-square flex-shrink-0 ms-2"></div>
+        </div>
+        
+        <div class="row mb-3 align-items-center">
+            <label class="form-label col-2 mb-0 p-0 text-center text-wrap text-break">Label secondaire</label>
+            <div class="red-square flex-shrink-0 ms-2"></div>
+        </div>
+        
+        <div class="row mb-3 align-items-center">
+            <label class="form-label col-2 mb-0 p-0 text-center text-wrap text-break">Label succès</label>
+            <div class="red-square flex-shrink-0 ms-2"></div>
+        </div>
+    </div>
+    
+    <!-- Boosted JavaScript -->
+    <script src="node_modules/boosted/dist/js/boosted.bundle.min.js"></script>
+</body>
+</html>
